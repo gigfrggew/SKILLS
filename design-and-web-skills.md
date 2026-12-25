@@ -69,6 +69,7 @@ Skills and libraries for UI/UX, websites, logos, animation and 3D.
 | kage-optimise | A scroll-driven Three.js walk through a Kyoto temple, optimised | You want a reference for 3D storytelling | [GitHub](https://github.com/devinilabs/kage-optimise) | Saved |
 | 3d-model-anything | Turns iPhone LiDAR scans and photos into editable Three.js rooms | You want a real room as a 3D scene | [GitHub](https://github.com/wesbos/3d-model-anything) | Saved |
 | mcp-for-blender | Lets an AI control Blender | You want to model in Blender by prompting | [GitHub](https://github.com/ahujasid/mcp-for-blender) | Saved |
+| anatomy | Explains a technical idea as an interactive isometric figure in SVG, WebGL or 3D | You want a visual that shows how something works | [GitHub](https://github.com/wheresryan22/anatomy) | Not saved yet |
 
 ## See also
 
