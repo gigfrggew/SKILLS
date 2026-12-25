@@ -14,6 +14,12 @@ Skills and tools for generating images and video, editing footage, motion graphi
 | Open-Generative-AI | Self-hosted image and video generation studio with many models (advertised as having no content filters) | You want many models in one interface | [GitHub](https://github.com/Anil-matcha/Open-Generative-AI) | Saved |
 | open-higgsfield | Image and video generation studio with one prompt bar and a gallery of results | You want a simple generation studio | [GitHub](https://github.com/wide-trace/open-higgsfield) | Saved |
 
+## Image editing
+
+| Skill | What it does | Use it when | Link | Status |
+|---|---|---|---|---|
+| gimp-mcp | Lets an AI control the GIMP image editor: background removal, colours, layers, text (needs GIMP 3.2 or newer) | You want to edit a photo by describing the change | [GitHub](https://github.com/gimp-mcp/gimp-mcp) | Not saved yet |
+
 ## Making video with code
 
 | Skill | What it does | Use it when | Link | Status |
